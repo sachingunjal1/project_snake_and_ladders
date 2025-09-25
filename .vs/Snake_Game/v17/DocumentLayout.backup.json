@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Rohan\u0027s Workplace\\Snake_Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7471F8B2-2432-44B5-B3D0-DA78A11C194B}|Snake_Game.csproj|c:\\rohan\u0027s workplace\\snake_game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7471F8B2-2432-44B5-B3D0-DA78A11C194B}|Snake_Game.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C543987-8FB4-4F58-B909-D8D288031D12}|..\\snakes_ladders_logic\\snakes_ladders_logic.csproj|c:\\rohan\u0027s workplace\\snakes_ladders_logic\\gamelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1C1BB7-137A-4546-878B-57A2FAA73D0B}|..\\Snakes_And_Ladders.Tests\\Snakes_And_Ladders.Tests.csproj|c:\\rohan\u0027s workplace\\snakes_and_ladders.tests\\gamelogictests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7471F8B2-2432-44B5-B3D0-DA78A11C194B}|Snake_Game.csproj|c:\\rohan\u0027s workplace\\snake_game\\snake_game.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7471F8B2-2432-44B5-B3D0-DA78A11C194B}|Snake_Game.csproj|solutionrelative:snake_game.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C543987-8FB4-4F58-B909-D8D288031D12}|..\\snakes_ladders_logic\\snakes_ladders_logic.csproj|c:\\rohan\u0027s workplace\\snakes_ladders_logic\\boardconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameLogicTests.cs",
+              "DocumentMoniker": "C:\\Rohan\u0027s Workplace\\Snakes_And_Ladders.Tests\\GameLogicTests.cs",
+              "RelativeDocumentMoniker": "..\\Snakes_And_Ladders.Tests\\GameLogicTests.cs",
+              "ToolTip": "C:\\Rohan\u0027s Workplace\\Snakes_And_Ladders.Tests\\GameLogicTests.cs",
+              "RelativeToolTip": "..\\Snakes_And_Ladders.Tests\\GameLogicTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T10:35:41.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BoardConfig.json",
+              "DocumentMoniker": "C:\\Rohan\u0027s Workplace\\snakes_ladders_logic\\BoardConfig.json",
+              "RelativeDocumentMoniker": "..\\snakes_ladders_logic\\BoardConfig.json",
+              "ToolTip": "C:\\Rohan\u0027s Workplace\\snakes_ladders_logic\\BoardConfig.json",
+              "RelativeToolTip": "..\\snakes_ladders_logic\\BoardConfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T10:07:27.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Snake_Game.csproj",
+              "DocumentMoniker": "C:\\Rohan\u0027s Workplace\\Snake_Game\\Snake_Game.csproj",
+              "RelativeDocumentMoniker": "Snake_Game.csproj",
+              "ToolTip": "C:\\Rohan\u0027s Workplace\\Snake_Game\\Snake_Game.csproj",
+              "RelativeToolTip": "Snake_Game.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T10:05:58.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Rohan\u0027s Workplace\\Snake_Game\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Rohan\u0027s Workplace\\Snake_Game\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T10:02:34.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameLogic.cs",
+              "DocumentMoniker": "C:\\Rohan\u0027s Workplace\\snakes_ladders_logic\\GameLogic.cs",
+              "RelativeDocumentMoniker": "..\\snakes_ladders_logic\\GameLogic.cs",
+              "ToolTip": "C:\\Rohan\u0027s Workplace\\snakes_ladders_logic\\GameLogic.cs",
+              "RelativeToolTip": "..\\snakes_ladders_logic\\GameLogic.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T10:05:20.797Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

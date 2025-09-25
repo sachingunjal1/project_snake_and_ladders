@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "9SJcsmzMsRE=",
+  "success": false,
+  "projectFilePath": "C:\\Rohan's Workplace\\Snake_Game\\Snake_Game\\Snake_Game.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Rohan's Workplace\\Snake_Game\\snakes_ladders_logic\\snakes_ladders_logic.csproj'. Check that the project reference is valid and that the project file exists.",
+      "projectPath": "C:\\Rohan's Workplace\\Snake_Game\\Snake_Game\\Snake_Game.csproj",
+      "filePath": "C:\\Rohan's Workplace\\Snake_Game\\Snake_Game\\Snake_Game.csproj",
+      "libraryId": "C:\\Rohan's Workplace\\Snake_Game\\snakes_ladders_logic\\snakes_ladders_logic.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
